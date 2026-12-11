@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>DevSweep updates</description>
     <language>en</language>
     <item>
+      <title>DevSweep 0.4.0</title>
+      <pubDate>Fri, 11 Dec 2026 06:37:21 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>New: DevSweep Pro features, unlocked for everyone in this version</h3>
+<ul><li>Auto-clean (off by default): DevSweep moves safe items to the Trash by itself, daily or weekly, when free space runs low, or after a background scan. Every run is listed in History, and its items can be put back.</li><li>Projects: build output grouped by project, with sizes, last activity and stale projects to review and clean.</li><li>Ignore list: hide an item or a whole project from scans, suggestions and auto-clean.</li><li>Smart alerts: a free-space forecast, warnings when a project grows fast, and a weekly digest, in Notification Center or the notch.</li><li>Notch notifications: alerts that grow out of the notch, with quiet times and a rate limit.</li><li>More ecosystems: Android, Flutter/Dart, Maven, Python, Bazel, ccache, Deno and Unity caches and build output.</li><li>Git bloat: what fills your repositories&#x27; .git folders, with git gc, worktree prune and LFS prune to slim them.</li><li>Space Lens: a sunburst of where your disk space goes, in the Space module.</li><li>System Load: a new module that watches CPU and memory, with alerts when the Mac is under load. Optional relief stops idle developer background processes such as build daemons, only for the kinds you turn on.</li></ul>
+<h3>Safer cleaning</h3>
+<ul><li>SDKs, runtimes and toolchains in use are never selected or auto-cleaned. A simulator runtime that any installed Xcode or simulator uses stays, and a Rust toolchain stays while a process runs from it.</li><li>Installed tools and package caches that must be downloaded again (Cargo registry, SwiftPM cache, CocoaPods specs, Android SDKs, Gradle distributions) are never preselected or auto-cleaned, and cleaning them asks first, with the size to download again.</li><li>Size alone is no longer a reason to recommend deleting something, and Select Recommended no longer picks a part when its whole folder is already selected.</li><li>Pub, Deno and Maven caches and the Bazel server are kept safe while they are in use.</li><li>Reports saved by an older version are no longer reused when their cleaning rules have changed; DevSweep scans again instead.</li></ul>
+<h3>Fixes</h3>
+<ul><li>System Load relief stops only the process it sampled, never a reused process ID, and never the Gradle or Kotlin daemon of a build running in Android Studio or IntelliJ IDEA.</li><li>A CPU level hovering around the alert threshold no longer keeps an alert open forever.</li><li>Notch alerts that were held back during quiet times or by the rate limit are shown later instead of being lost; alerts the notch cannot show go to Notification Center; the notch stays quiet while the screen is locked or the display sleeps.</li><li>The command-line tool names the items a clean will leave out, and the flag that includes them, before it asks. It exits with 2 when nothing is left to clean and 4 when some items were left out.</li><li>The download confirmation names the package caches it refers to.</li><li>Space, History and Space Lens show their numbers and headers correctly.</li></ul>
+      ]]></description>
+      <enclosure url="https://github.com/trongify0114/devsweep-releases/releases/download/v0.4.0/DevSweep-0.4.0.zip" sparkle:edSignature="SrfMPfxH9M3lq2ju8nzoNhBuEzP1sPapoxOm9AB+Oy/U+qnS4HviOFmW8Cb5I3G41opxOLnosChCoNYMUy99CA==" length="10591685" type="application/octet-stream"></enclosure>
+    </item>
+    <item>
       <title>DevSweep 0.3.1</title>
       <pubDate>Sun, 18 Oct 2026 08:29:04 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
@@ -62,6 +78,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ll9VVgWpB86Da7C9xRcq5SS0Oh7CnVGJ7ieXEB/yaxeGvbz/sU8/rP9eN63m/kEvcx0Y1/mxgEn1U3xGSougDQ==
-length: 6436
+edSignature: +7iCiSQW45rP6nAtrsqwBSLuBXn8JIit2LF2bABiWfF5qR7RZ7yqlAfr9EAF2Xwr2p3EPmuQnNt3s3E6yIEHCg==
+length: 10170
 -->
